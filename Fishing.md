@@ -40,21 +40,21 @@ Magnetic bait
 There are currently 6 types of fishing rods added to the mod.
 
 ### Stone fishing rod stone
-Default durability: 32
-Crafting material: Any cobblestone block
-Iron fishing rod iron
-Default durability: 64
-Crafting material: Iron ingot
-Gold fishing rod golden
-Default durability: 32
-Crafting material: Gold ingot
-Crystal fishing rod crystal
-Default durability: 80
-Crafting material: Amethyst shard
-Diamond fishing rod diamond
-Default durability: 128
-Crafting material: Diamond
-Netherite fishing rod netherite
-Default durability: 512
-Crafting material: Netherite ingot
-Item is fireproof
+> Default durability: 32
+> Crafting material: Any cobblestone block
+### Iron fishing rod iron
+> Default durability: 64
+> Crafting material: Iron ingot
+### Gold fishing rod golden
+> Default durability: 32
+> Crafting material: Gold ingot
+### Crystal fishing rod crystal
+> Default durability: 80
+> Crafting material: Amethyst shard
+### Diamond fishing rod diamond
+> Default durability: 128
+> Crafting material: Diamond
+### Netherite fishing rod netherite
+> Default durability: 512
+> Crafting material: Netherite ingot
+> Item is fireproof

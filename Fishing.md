@@ -29,3 +29,32 @@ Magnetic bait
 > Increases fishing speed by 2
 > Does not increase fishing luck
 > Bonus: Increases the chance of catching a crate to 25% instead of the usual 5% chance (excluding luck modifiers)
+
+# Fishing Rods
+![](https://private-user-images.githubusercontent.com/181638259/371776548-c67fd9f4-937c-4620-8911-476130c9f5c0.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjc1ODQyNzUsIm5iZiI6MTcyNzU4Mzk3NSwicGF0aCI6Ii8xODE2MzgyNTkvMzcxNzc2NTQ4LWM2N2ZkOWY0LTkzN2MtNDYyMC04OTExLTQ3NjEzMGM5ZjVjMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwOTI5JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDkyOVQwNDI2MTVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jNWQyYjYwNWVjNzNkZDg0NWRlNTM1NjhiYjlkOTEyZDdkMjdmZDZjZmRjYzhmOGMzYjBjNjk3ZjhjMjRjNjc3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.3vCKAywuvOdiFsALySHn2liNsjDrPTmz1PGdpqDRO9Y)
+
+## Types
+
+***
+
+There are currently 6 types of fishing rods added to the mod.
+
+### Stone fishing rod stone
+Default durability: 32
+Crafting material: Any cobblestone block
+Iron fishing rod iron
+Default durability: 64
+Crafting material: Iron ingot
+Gold fishing rod golden
+Default durability: 32
+Crafting material: Gold ingot
+Crystal fishing rod crystal
+Default durability: 80
+Crafting material: Amethyst shard
+Diamond fishing rod diamond
+Default durability: 128
+Crafting material: Diamond
+Netherite fishing rod netherite
+Default durability: 512
+Crafting material: Netherite ingot
+Item is fireproof

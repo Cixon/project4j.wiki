@@ -2,7 +2,7 @@
 
 This modpack brings back the charm from the early days of Minecraft's Legacy Console Edition updates such as reviving Legacy Structures, Custom Worlds, and the iconic Skin Packs whilst also including many new modded content such as biomes and new dimensions!
 
-Dive into the nostalgia head-on if you wish but bare in mind, it's not ALL the love and dandy you're familiar with.
+Dive into the nostalgia head-on if you wish but bare in mind, it's not ALL the love and dandy you know.
 
 There is many new content here that you may or may not be familiar with!
 

@@ -1,7 +1,8 @@
 # Getting Started
 A minigame initiates whenever a fish is hooked, you'll still need to reel but requires a skill check to complete the fish capturing.
 
-![](https://private-user-images.githubusercontent.com/181638259/371753952-0dd7ce68-0dbe-4c79-b29e-9d0e27550963.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjc1ODI4NTksIm5iZiI6MTcyNzU4MjU1OSwicGF0aCI6Ii8xODE2MzgyNTkvMzcxNzUzOTUyLTBkZDdjZTY4LTBkYmUtNGM3OS1iMjllLTlkMGUyNzU1MDk2My5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwOTI5JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDkyOVQwNDAyMzlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03NDdkYjNlZWE2ZDYzZWVkMDUwZDYxYmY4Y2IxZjMxZGE3MzFkOTVhMGVlYmJiNWI5YmQ5MGY0NGEzZjRiMmRlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.c0QIxFck7QyUd90vzNDV0udI1T2QBx3nlY8ZVJwm-MY)
+![371753952-0dd7ce68-0dbe-4c79-b29e-9d0e27550963](https://github.com/user-attachments/assets/391db49e-1405-4398-9290-30218767b3f6)
+
 
 >>> **Try your best to reel when the white bar is in the center where the green is!**
 

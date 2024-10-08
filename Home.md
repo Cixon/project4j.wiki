@@ -6,6 +6,6 @@ Dive into the nostalgia head-on if you wish but bare in mind, it's not ALL the l
 
 There is many new content here that you may or may not be familiar with!
 
-Luckily, this wiki is your go-to source for all the guidance you need to thrive in this alternative envision of Legacy Console Edition. Whether you're a seasoned explorer or a newcomer, our pages should equip you with the knowledge to tackle challenges, discover new content, and relive the classic experience with modded twists.
+Luckily, this wiki is your go-to source for all the guidance you need to thrive in this alternative envision of Legacy Console Edition. Whether you're a seasoned player or a veteran, our pages should equip you with the knowledge to tackle challenges and discover new content as you go.
 
-Adventure awaits—let’s build something amazing!
+Adventure awaits—let’s build something great!

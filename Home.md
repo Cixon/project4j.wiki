@@ -1,4 +1,4 @@
-# You've discovered the semi-official guide for Project 4J !!!
+# You've discovered the semi-official wiki for Project 4J !!!
 
 This modpack brings back the charm from the early days of Minecraft's Legacy Console Edition updates such as reviving legacy structures, custom worlds, and the iconic Skin Packs whilst also including many new modded content such as biomes and new dimensions!
 

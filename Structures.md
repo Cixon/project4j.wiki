@@ -34,18 +34,9 @@
 
 # Nether
 
-## A
-
-## B
-
-## C
-
-## D
-
-## E
-
 ## F
 
+### Forbidden castle
 
 # End
 

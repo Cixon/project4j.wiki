@@ -2,7 +2,7 @@
 Nether is a mix between 1.16 and Old Nether. Lighting is darker, more dangerous and even more mobs and structures!
 
 
-# 👹 Mobs 👹
+## 👹 Mobs 👹
 
 ### Fire Warrior
 > [BossCraft Respawn](https://modrinth.com/mod/bosscraft-unofficial-port) mod ↗️
@@ -12,7 +12,7 @@ Nether is a mix between 1.16 and Old Nether. Lighting is darker, more dangerous 
 > [EB's Wildfire](https://modrinth.com/mod/ebs-wildfire) mod ↗️
 
 
-# ⛓️ Structures ⛓️ 
+## ⛓️ Structures ⛓️ 
 
 ### Forbidden Castle
 > [Incendium](https://modrinth.com/datapack/incendium) datapack ↗️

@@ -1,5 +1,5 @@
 # Getting Started
-A minigame initiates whenever a fish is hooked, you'll still need to reel but requires a skill check to complete the fish capturing.
+A minigame initiates whenever a fish is hooked, you'll still need to reel but requires a skill check to complete the capture.
 
 ![371753952-0dd7ce68-0dbe-4c79-b29e-9d0e27550963](https://github.com/user-attachments/assets/391db49e-1405-4398-9290-30218767b3f6)
 

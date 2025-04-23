@@ -14,9 +14,9 @@ Nether is a mix between 1.16 and Old Nether. Lighting is darker, more dangerous 
 
 # ⛓️ Structures ⛓️ 
 
-## Forbidden Castle
+### Forbidden Castle
 > [Incendium](https://modrinth.com/datapack/incendium) datapack ↗️
-## Fortress Tower
+### Fortress Tower
 > Structory mod ↗️
-## Strange Outpost
+### Strange Outpost
 > Structory mod ↗️

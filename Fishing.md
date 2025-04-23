@@ -4,7 +4,7 @@ A minigame starts when a fish is hooked, you still need to reel but requires a s
 ![371753952-0dd7ce68-0dbe-4c79-b29e-9d0e27550963](https://github.com/user-attachments/assets/391db49e-1405-4398-9290-30218767b3f6)
 
 
->>> **Try your best to reel when the white bar is in the center where the green is!**
+> **Try your best to reel when the white bar is in the center where the green is!**
 
 
 # Baits

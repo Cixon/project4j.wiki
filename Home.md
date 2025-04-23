@@ -1,6 +1,6 @@
 # You've discovered the semi-official wiki for Project 4J !!!
 
-This modpack brings back the charm from the early days of Minecraft's Legacy Console Edition updates such as reviving Legacy Structures, Custom Worlds, and the iconic Skin Packs whilst also including many new modded content such as biomes and new dimensions!
+This modpack brings back the charm of the early Legacy Console Edition by reviving Legacy Structures, Legacy Terrain, and the iconic Skin Packs whilst also including many new content such as mods!
 
 Dive into the nostalgia head-on if you wish but bare in mind, it's not ALL the love and dandy you know.
 

@@ -7,7 +7,6 @@
 
 - reverted to old ocelot taming
 - reverted to old projectile motion
-- reverted to old regeneration
 - reverted to old sheep drops
 - reverted to old stronghold loot
 - reverted to old tool damage
@@ -49,6 +48,9 @@
 ***
 
 ## Player Changes
+
+**General Changes**
+> Reverted to old regeneration
 
 **Reverted boat mechanics**
 > Boats break upon impact

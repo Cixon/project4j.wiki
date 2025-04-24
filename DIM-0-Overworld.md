@@ -17,6 +17,10 @@ Terrestria
 > Craft the scrolls in the tools and weapons tab.
 ### Ice And Fire Dragons
 > Overworld dragons are very strong and found in various biomes although they're uninterested unless provoked. Once defeated, use your empty hand to harvest scales and bones to craft rewarding tools, weapons and even armor!
+
+![G1OhhyN](https://github.com/user-attachments/assets/0fada5fd-2f41-4558-84bf-a5d4a918f728)
+
+
 ### Lunar Events
 > Pay close attention to the skies as you might be unlucky one night!
 ## 🌲 Biomes 🌲

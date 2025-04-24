@@ -21,10 +21,12 @@
 ## AI
 
 **Disabled drowned conversion**
+
 **Disabled entity cramming**
 
 **Enderdragon Changes**
 > Reverted to old AI
+
 > Reverted to old bossbar
 
 **Enderman Combat**
@@ -46,6 +48,7 @@
 
 **Reverted boat mechanics**
 > Boats break upon impact
+
 > Boat water particles
 
 **Reverted creative mode mechanics**
@@ -53,10 +56,12 @@
 
 **Reverted log behavior**
 > Axes no longer strip logs
+
 > Logs can only be placed vertically
 
 **Reverted 1.14 swimming changes**
 > Players no longer can swim like in the aquatic update
+
 > Vertical knockback when drowning, helps getting to surface
 
 ## Worldgen

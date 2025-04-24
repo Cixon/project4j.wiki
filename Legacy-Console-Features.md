@@ -18,10 +18,11 @@
 - slimes don't swim
 - undead mobs swim
 
+***
 
 ## AI
 
-- Disabled drowned conversion**
+- Disabled drowned conversion
 
 - Disabled entity cramming
 

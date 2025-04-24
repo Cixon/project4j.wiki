@@ -16,7 +16,7 @@ Terrestria
 > Defeat mobs that drop orbs in various biomes, orbs are consumed by Boss summoning scrolls.
 > Craft the scrolls in the tools and weapons tab.
 ### Ice And Fire Dragons
-> Overworld dragons can be found in various biomes although they're uninterested unless provoked.
+> Overworld dragons are very strong and found in various biomes although they're uninterested unless provoked. Once defeated, use your empty hand to harvest scales and bones to craft rewarding tools, weapons and even armor!
 ### Lunar Events
 > Pay close attention to the skies as you might be unlucky one night!
 ## 🌲 Biomes 🌲

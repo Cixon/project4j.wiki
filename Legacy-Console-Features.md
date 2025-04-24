@@ -57,6 +57,7 @@
 **Reverted log behavior**
 > Axes no longer strip logs
 
+
 > Logs can only be placed vertically
 
 **Reverted 1.14 swimming changes**

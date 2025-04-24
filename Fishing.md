@@ -9,7 +9,7 @@ A minigame starts when a fish is hooked, you still need to reel but requires a s
 
 # Baits
 
-Bait can be held along with a fishing rod while fishing to increase speed and provide other fishing buffs depending on what bait you use.
+Bait can be held in off-hand while fishing rod to increase speed and provide other fishing buffs depending on what bait you use.
 
 ***
 

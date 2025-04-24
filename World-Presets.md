@@ -1,7 +1,9 @@
 # Disclaimer❗
 It's **not** recommended to change the World Preset or Type although, you may explore a plethora of presets from Moderner Beta mod.
 
-## Tutorial
+### Tutorial
+
+***
 
 > Create new world
 
@@ -10,6 +12,8 @@ It's **not** recommended to change the World Preset or Type although, you may ex
 > 'Customize'
 
 > 'Reset Settings'
+
+***
 
 From here, you can now choose any World Preset(s) outside the supported space of P4J. Options below:
 

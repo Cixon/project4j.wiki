@@ -21,6 +21,9 @@ The Forbidden Castle is one of the largest and most complex structures from [Inc
 
 Despite the danger, conquering the castle rewards you with some of P4J’s highest-tier custom loot, including Netherite!
 
+![ksnip_20250423-232414](https://github.com/user-attachments/assets/a150f14a-920c-484f-9263-75ee3dbb8b54)
+
+
 ### Fortress Tower
 > Structory mod ↗️
 ### Strange Outpost

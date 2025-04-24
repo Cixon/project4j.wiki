@@ -13,9 +13,12 @@ Terrestria
 ## 🔥 Dangers / Hazards 🔥
 
 ### BossCraft Mobs
+> Defeat mobs that drop orbs in various biomes, orbs are consumed by Boss summoning scrolls.
+> Craft the scrolls in the tools and weapons tab.
 ### Ice And Fire Dragons
+> Overworld dragons can be found in various biomes although they're uninterested unless provoked.
 ### Lunar Events
-
+> Pay close attention to the skies as you might be unlucky one night!
 ## 🌲 Biomes 🌲
 
 ### Beta Forest

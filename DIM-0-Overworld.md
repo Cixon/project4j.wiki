@@ -10,6 +10,8 @@ Biomes O Plenty
 Terrestria
 > Terrestria is a mod created by coderbot16, valoeghese and neusfear. It adds several new biomes to the [Overworld](https://minecraft.wiki/w/Overworld), alongside new trees and foliage to go along with them. It also includes several features and biomes from older mods such as [Redwoods](https://ftb.fandom.com/wiki/Redwoods) and [ExtrabiomesXL](https://ftb.fandom.com/wiki/ExtrabiomesXL).
 
+***
+
 ## 🔥 Dangers / Hazards 🔥
 
 ### BossCraft Mobs
@@ -23,6 +25,9 @@ Terrestria
 
 ### Lunar Events
 > Pay close attention to the skies as you might be unlucky one night!
+
+***
+
 ## 🌲 Biomes 🌲
 
 ### Beta Forest

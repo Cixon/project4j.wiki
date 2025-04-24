@@ -25,6 +25,16 @@ Despite the danger, conquering the castle rewards you with some of P4J’s highe
 
 
 ### Fortress Tower
-> Structory mod ↗️
+> Structory mod
+
+Fortress Tower is found in close proximity of a [Nether Fortress](https://minecraft.fandom.com/wiki/Nether_Fortress) ↗️. A safety deposit of random loot.
+
+![ksnip_20250424-001738](https://github.com/user-attachments/assets/35f0db7d-ee16-4663-bfd4-f0e47c1d46d4)
+
+
 ### Strange Outpost
-> Structory mod ↗️
+> Structory mod
+
+This awfully tall tower often found in the Soul Sand Valley. It's generally safe to loot.
+
+![ksnip_20250424-002737](https://github.com/user-attachments/assets/c5f3f435-58a8-4e8d-90ed-8cd45e05e9e0)

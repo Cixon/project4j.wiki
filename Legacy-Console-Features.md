@@ -5,6 +5,7 @@
 
 ## General Changes
 
+- reverted to old ocelot taming
 - reverted to old projectile motion
 - reverted to old regeneration
 - reverted to old sheep drops
@@ -20,9 +21,9 @@
 
 ## AI
 
-**Disabled drowned conversion**
+- Disabled drowned conversion**
 
-**Disabled entity cramming**
+- Disabled entity cramming
 
 **Enderdragon Changes**
 > Reverted to old AI

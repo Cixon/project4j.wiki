@@ -11,6 +11,7 @@ Nether is a mix between 1.16 and Old Nether. Lighting is darker, more dangerous 
 ### Wildfire
 > [EB's Wildfire](https://modrinth.com/mod/ebs-wildfire) mod ↗️
 
+***
 
 ## ⛓️ Structures ⛓️ 
 

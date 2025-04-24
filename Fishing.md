@@ -8,52 +8,44 @@ A minigame starts when a fish is hooked, you still need to reel but requires a s
 
 
 # Baits
+> **Bait can be held in off-hand while fishing to increase speed and provide other fishing buffs depending on what bait you use.**
 
-Bait can be held in off-hand while fishing rod to increase speed and provide other fishing buffs depending on what bait you use.
+**Bait**
+- Increases fishing speed by 2
+- Does not increase fishing luck
 
-***
+**Lucky bait**
+- Does not increase fishing speed
+- Increases fishing luck by 2
 
-![](https://private-user-images.githubusercontent.com/181638259/371756745-1b01c2a7-7394-44d4-a08c-89f8a9574fd3.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjc1ODQxNTksIm5iZiI6MTcyNzU4Mzg1OSwicGF0aCI6Ii8xODE2MzgyNTkvMzcxNzU2NzQ1LTFiMDFjMmE3LTczOTQtNDRkNC1hMDhjLTg5ZjhhOTU3NGZkMy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwOTI5JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDkyOVQwNDI0MTlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04MGIzYmE1ODUxYjI0MTU3MjJmMWI0MDQ2Y2NjYzkzZDdhMTQ5NGNlNjMxM2U5NTM0OTZjNTNhZjFkYjkwN2RiJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.1RSntJs-8gI5MAFN14aNsHGeovi-lgOUIvRurO35XCI)
-
-Bait
-> Increases fishing speed by 2
-> Does not increase fishing luck
-
-Lucky bait
-> Does not increase fishing speed
-> Increases fishing luck by 2
-
-Magnetic bait
-> Increases fishing speed by 2
-> Does not increase fishing luck
-> Bonus: Increases the chance of catching a crate to 25% instead of the usual 5% chance (excluding luck modifiers)
+**Magnetic bait**
+- Increases fishing speed by 2
+- Does not increase fishing luck
+- Bonus: Increases the chance of catching a crate to 25% instead of the usual 5% chance (excluding luck modifiers)
 
 # Fishing Rods
 ![371776548-c67fd9f4-937c-4620-8911-476130c9f5c0](https://github.com/user-attachments/assets/9e7784f6-2262-49e1-b72c-112390b3829a)
 
 
 ## Types
-
-***
-
-There are currently 6 types of fishing rods added to the mod.
+> **There are currently 6 types of fishing rods added to the mod.**
 
 ### Stone fishing rod stone
-> Default durability: 32
-> Crafting material: Any cobblestone block
+- Default durability: 32
+- Crafting material: Any cobblestone block
 ### Iron fishing rod iron
-> Default durability: 64
-> Crafting material: Iron ingot
+- Default durability: 64
+- Crafting material: Iron ingot
 ### Gold fishing rod golden
-> Default durability: 32
-> Crafting material: Gold ingot
+- Default durability: 32
+- Crafting material: Gold ingot
 ### Crystal fishing rod crystal
-> Default durability: 80
-> Crafting material: Amethyst shard
+- Default durability: 80
+- Crafting material: Amethyst shard
 ### Diamond fishing rod diamond
-> Default durability: 128
-> Crafting material: Diamond
+- Default durability: 128
+- Crafting material: Diamond
 ### Netherite fishing rod netherite
-> Default durability: 512
-> Crafting material: Netherite ingot
-> Item is fireproof
+- Default durability: 512
+- Crafting material: Netherite ingot
+- Item is fireproof

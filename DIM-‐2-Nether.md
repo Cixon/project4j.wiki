@@ -16,6 +16,11 @@ Nether is a mix between 1.16 and Old Nether. Lighting is darker, more dangerous 
 
 ### Forbidden Castle
 > [Incendium](https://modrinth.com/datapack/incendium) datapack ↗️
+
+The Forbidden Castle is one of the largest and most complex structures from [Incendium](https://modrinth.com/datapack/incendium). Adjusted to spawn in the Nether Wastes, you’ll face 6* new Piglin types—knights, archers, blacksmiths, alchemists, paratroopers, and scouts. But beware! Each one has specialized AI designed to thwart intruders.
+
+Despite the danger, conquering the castle rewards you with some of P4J’s highest-tier custom loot, including Netherite!
+
 ### Fortress Tower
 > Structory mod ↗️
 ### Strange Outpost

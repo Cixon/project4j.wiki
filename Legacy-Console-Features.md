@@ -46,6 +46,8 @@
 **Zombie Changes**
 > Disabled zombie reinforcements
 
+***
+
 ## Player Changes
 
 **Reverted boat mechanics**

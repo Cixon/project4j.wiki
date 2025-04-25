@@ -6,6 +6,7 @@
 ## General Changes
 
 - reverted to old ocelot taming
+> unable to tame cats normally, see [guide](https://youtu.be/zjCZ4BmQIoQ?si=6uh5kyMnXE2YLStk&t=32) ↗️
 - reverted to old golden apple effects
 - reverted to old projectile motion
 - reverted to old sheep drops

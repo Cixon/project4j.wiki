@@ -12,7 +12,7 @@ Terrestria
 
 ***
 
-## 🔥 Dangers / Hazards 🔥
+## 👹 Mobs 👹
 
 ### BossCraft Mobs
 > Defeat mobs that drop orbs in various biomes, orbs are consumed by Boss summoning scrolls.

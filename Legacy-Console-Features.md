@@ -34,7 +34,7 @@
 > Ghast display fire
 
 **Skeleton Combat**
-> . . .
+> No longer strafes
 
 **Squid Changes**
 > Survive on land

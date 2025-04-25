@@ -8,10 +8,8 @@
 - reverted to old ocelot taming
 - reverted to old projectile motion
 - reverted to old sheep drops
-- reverted to old stronghold loot
 - reverted to old tool damage
 - reverted to old wolves
-- reverted to old zombie piglin gold drops
 - silverfish soul sand damage
 - slimes cannot swim
 - undead can swim
@@ -30,7 +28,7 @@
 > Reverted to old bossbar
 
 **Enderman Combat**
-> . . .
+> Reverted to Legacy Console Edition's behavior - [video](https://www.youtube.com/watch?v=PNR-qQcirY8) ↗️
 
 **Ghast Changes**
 > Ghast display fire

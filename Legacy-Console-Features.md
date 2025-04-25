@@ -21,50 +21,49 @@
 - Disabled entity cramming
 
 **Enderdragon Changes**
-> Reverted to old AI
+- Reverted to old AI
 
-> Reverted to old bossbar
+- Reverted to old bossbar
 
 **Enderman Combat**
-> Reverted to Legacy Console Edition's behavior - [video](https://www.youtube.com/watch?v=PNR-qQcirY8) ↗️
+- Reverted to Legacy Console Edition's behavior - [video](https://www.youtube.com/watch?v=PNR-qQcirY8) ↗️
 
 **Ghast Changes**
-> Ghast display fire
+- Ghast display fire
 
 **Skeleton Combat**
-> No longer strafes
+- No longer strafes
 
 **Squid Changes**
-> Survive on land
+- Survive on land
 
 **Zombie Changes**
-> Disabled zombie reinforcements
+- Disabled zombie reinforcements
 
 ***
 
 ### Player Changes
 
 **General Changes**
-> Reverted to old regeneration
+- Reverted to old regeneration
 
 **Reverted boat mechanics**
-> Boats break upon impact
+- Boats break upon impact
 
-> Boat water particles
+- Boat water particles
 
 **Reverted creative mode mechanics**
-> Delay on portal entry
+- Delay on portal entry
 
 **Reverted log behavior**
-> Axes no longer strip logs
+- Axes no longer strip logs
 
-
-> Logs can only be placed vertically
+- Logs can only be placed vertically
 
 **Reverted 1.14 swimming changes**
-> Players no longer can swim like in the aquatic update
+- Players no longer can swim like in the aquatic update
 
-> Vertical knockback when drowning, helps getting to surface
+- Vertical knockback when drowning, helps getting to surface
 
 ***
 

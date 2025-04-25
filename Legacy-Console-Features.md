@@ -18,8 +18,6 @@
 
 ### AI
 
-- Disabled drowned conversion
-
 - Disabled entity cramming
 
 **Enderdragon Changes**

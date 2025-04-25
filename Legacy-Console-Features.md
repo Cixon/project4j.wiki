@@ -1,5 +1,5 @@
 # TU0 - TU14
-**Project 4J is built on Legacy Console’s older Title Updates.** ↗️
+**Project 4J is built on Legacy Console’s older [Title Updates](https://minecraft.fandom.com/wiki/Legacy_Console_Edition_version_history).** ↗️
 
 **In this page, I’ll preview all the exclusive features from this version!**
 
@@ -12,14 +12,13 @@
 - reverted to old tool damage
 - reverted to old wolves
 - reverted to old zombie piglin gold drops
-- silent villagers
 - silverfish soul sand damage
-- slimes don't swim
-- undead mobs swim
+- slimes cannot swim
+- undead can swim
 
 ***
 
-## AI
+### AI
 
 - Disabled drowned conversion
 
@@ -47,7 +46,7 @@
 
 ***
 
-## Player Changes
+### Player Changes
 
 **General Changes**
 > Reverted to old regeneration
@@ -71,4 +70,15 @@
 
 > Vertical knockback when drowning, helps getting to surface
 
-## Worldgen
+***
+
+### Worldgen
+
+- added worldsize limitations for all dimensions
+- reverted to legacy console's biome mass bias
+- reverted to old [1.2.5 terrain](https://minecraft.fandom.com/wiki/Java_Edition_1.2.5) ↗️
+- reverted to old cave generation
+- reverted to old jungle generation
+- reverted to old ocean generation
+- removed **most** modern structures
+- removed warden update

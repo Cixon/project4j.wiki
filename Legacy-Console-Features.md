@@ -6,6 +6,7 @@
 ## General Changes
 
 - reverted to old ocelot taming
+- reverted to old golden apple effects
 - reverted to old projectile motion
 - reverted to old sheep drops
 - reverted to old tool damage
@@ -45,7 +46,12 @@
 ### Player Changes
 
 **General Changes**
+- Reverted to old block break/build reach
+- Reverted to old critical hits
+> players don't need to stop sprinting to crit
 - Reverted to old regeneration
+- Reverted to old vertical jump velocity
+- Sleep resets weather
 
 **Reverted boat mechanics**
 - Boats break upon impact
@@ -63,7 +69,7 @@
 **Reverted 1.14 swimming changes**
 - Players no longer can swim like in the aquatic update
 
-- Vertical knockback when drowning, helps getting to surface
+- Vertical knockback when drowning, works against you
 
 ***
 

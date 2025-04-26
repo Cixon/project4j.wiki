@@ -76,6 +76,7 @@
 
 ### Worldgen
 
+- added [water wells](https://imgur.com/GNSIET0) ↗️
 - added worldsize limitations for all dimensions
 - reverted to legacy console's biome mass bias
 - reverted to old [1.2.5 terrain](https://minecraft.fandom.com/wiki/Java_Edition_1.2.5) ↗️
